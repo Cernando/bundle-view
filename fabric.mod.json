@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "bundleview",
+	"version": "${version}",
+	"name": "Bundle View",
+	"description": "在背包界面直接查看并拿取收纳袋里的物品（纯客户端 MOD）",
+	"authors": ["Cernando"],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.cernando.bundleview.BundleViewClient"]
+	},
+	"mixins": ["bundleview.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.1.2",
+		"java": ">=25"
+	}
+}
