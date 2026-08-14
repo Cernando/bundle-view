@@ -1,0 +1,8 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "com.cernando.bundleview.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": ["AbstractContainerScreenMixin"],
+	"injectors": { "defaultRequire": 1 }
+}
